@@ -1,0 +1,6 @@
+{
+  "name": "Rueda de la Vida",
+  "description": "Aplicación web minimalista e interactiva para autoevaluación personal con la Rueda de la Vida y gráfico de radar exportable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

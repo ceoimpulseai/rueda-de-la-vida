@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* Calm, light-only wellness palette */
+  --color-cream: #faf8f4; /* page background */
+  --color-surface: #ffffff; /* card / panel background */
+  --color-surface-soft: #f6f2ea; /* subtle alt panel background */
+  --color-border-soft: #e5ded2; /* hairline borders */
+
+  --color-ink: #3f3b35; /* primary text */
+  --color-ink-soft: #6b6559; /* secondary text */
+  --color-ink-faint: #9c9587; /* placeholder / tertiary text */
+
+  --color-sage: #8fa888; /* primary accent (buttons, active states) */
+  --color-sage-deep: #6f8a68; /* accent hover/active */
+  --color-sage-soft: #e7eee3; /* soft accent background */
+
+  --color-stone: #cdbfa5; /* secondary warm accent */
+  --color-stone-soft: #f1e9da; /* soft warm background */
+
+  --color-clay: #bc8368; /* muted warning / destructive accent */
+  --color-clay-soft: #f3e4d9; /* soft clay background */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--color-cream);
+  color-scheme: light;
+}
+
+body {
+  color: var(--color-ink);
+}
